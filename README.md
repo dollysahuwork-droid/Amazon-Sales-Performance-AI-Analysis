@@ -133,6 +133,14 @@ This project demonstrates the use of Microsoft Excel alongside AI-assisted tools
 **Tools:** Microsoft Excel | ChatGPT | Julius AI  
 **Project area:** Data Analytics | Sales Performance Analysis | AI-Assisted Analysis
 
+---
 
+## 10. Project Dashboard
+
+### Dashboard 1
+![Amazon Sales Dashboard 1](Amazon-Sales-Performance-AI-Analysis.JPG)
+
+### Dashboard 2
+![Amazon Sales Dashboard 2](Amazon-Sales-Performance-AI-Analysis%202.JPG)
 
 
